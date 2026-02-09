@@ -41,7 +41,7 @@ public final class WebUiServer {
 
     public static void main(String[] args) throws IOException {
         int port = 8085;
-        HttpServer server = HttpServer.create(new InetSocketAddress("localhost", port), 0);
+        HttpServer server = HttpServer.create(new InetSocketAddress(port), 0);
         server.createContext("/", new RootHandler());
         server.createContext("/run", new RunHandler());
         server.createContext("/run-upload", new RunUploadHandler());
