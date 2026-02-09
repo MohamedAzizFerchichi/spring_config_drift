@@ -1,0 +1,18 @@
+# Git and IDE
+.git
+.gitignore
+.idea
+*.iml
+.vscode
+.cursor
+
+# Build artifacts (we build inside the image)
+target/
+dependency-reduced-pom.xml
+
+# Local test project (not needed in image)
+test-spring-project/
+
+# OS
+.DS_Store
+Thumbs.db

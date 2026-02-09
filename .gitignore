@@ -1,0 +1,25 @@
+# Build
+target/
+dependency-reduced-pom.xml
+*.jar
+lib/
+
+# Cursor
+.cursor/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local test project (not part of main release)
+test-spring-project/
